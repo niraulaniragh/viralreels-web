@@ -46,18 +46,18 @@ $$('[data-bit]').forEach((el) => { el.innerHTML = bitSVG(el.dataset.bit); });
 
 /* ── The 13 styles (colours from the reels' themes) ─────────────────────── */
 const THEMES = [
-  ['paper', 'Papel', '#ebe4d8', '#f8f4ec', '#ee6a2f', true],
-  ['studio', 'Estudio', '#efe7da', '#ffffff', '#ff6a2b', true],
+  ['paper', 'Paper', '#ebe4d8', '#f8f4ec', '#ee6a2f', true],
+  ['studio', 'Studio', '#efe7da', '#ffffff', '#ff6a2b', true],
   ['pastel', 'Pastel', '#e6ebff', '#ffffff', '#6c4dff', true],
-  ['mint', 'Menta', '#dff3ea', '#ffffff', '#00996f', true],
-  ['midnight', 'Medianoche', '#070b1a', '#1b1f4a', '#ffd23f'],
-  ['neon', 'Neón', '#0a0014', '#2a0a4a', '#00f5d4'],
-  ['sunset', 'Atardecer', '#1a0a0a', '#5a1e2e', '#ffb703'],
-  ['ocean', 'Océano', '#02121f', '#0b3d5c', '#4cc9f0'],
-  ['forest', 'Bosque', '#04120a', '#123d24', '#b5e48c'],
-  ['fire', 'Fuego', '#120400', '#4a1400', '#ff7b00'],
-  ['horror', 'Terror', '#050505', '#2a0505', '#ff2e2e'],
-  ['luxe', 'Lujo', '#0b0906', '#2b2113', '#d9b45a'],
+  ['mint', 'Mint', '#dff3ea', '#ffffff', '#00996f', true],
+  ['midnight', 'Midnight', '#070b1a', '#1b1f4a', '#ffd23f'],
+  ['neon', 'Neon', '#0a0014', '#2a0a4a', '#00f5d4'],
+  ['sunset', 'Sunset', '#1a0a0a', '#5a1e2e', '#ffb703'],
+  ['ocean', 'Ocean', '#02121f', '#0b3d5c', '#4cc9f0'],
+  ['forest', 'Forest', '#04120a', '#123d24', '#b5e48c'],
+  ['fire', 'Fire', '#120400', '#4a1400', '#ff7b00'],
+  ['horror', 'Horror', '#050505', '#2a0505', '#ff2e2e'],
+  ['luxe', 'Luxe', '#0b0906', '#2b2113', '#d9b45a'],
   ['noir', 'Noir 3D', '#05070a', '#10151c', '#4fd6ff'],
 ];
 const lum = (hex) => {
@@ -83,12 +83,12 @@ const hero = $('#heroVideo');
 const soundBtn = $('#soundBtn');
 const notifSub = $('.notif-sub');
 const REELS = { // one reel per language, each with its two openings
-  es: { file: 'punto-ciego', label: 'Reel de ejemplo en español: el punto ciego del ojo', a: '«Tienes un agujero en la vista»', b: '«Tu cerebro te esconde algo»' },
-  en: { file: 'blind-spot', label: 'Reel de ejemplo en inglés: el punto ciego del ojo', a: '“There’s a hole in your vision”', b: '“Your brain is hiding something”' },
+  es: { file: 'punto-ciego', label: 'Example reel in Spanish: the blind spot in your eye', a: '«Tienes un agujero en la vista»', b: '«Tu cerebro te esconde algo»' },
+  en: { file: 'blind-spot', label: 'Example reel in English: the blind spot in your eye', a: '“There’s a hole in your vision”', b: '“Your brain is hiding something”' },
 };
 if (hero) {
   hero.play().catch(() => {});
-  const pick = { lang: 'es', ab: 'a' };
+  const pick = { lang: 'en', ab: 'a' };
   ['lang', 'ab'].forEach((kind) => $$(`[data-${kind}]`).forEach((b) => b.addEventListener('click', () => {
     pick[kind] = b.dataset[kind];
     $$(`[data-${kind}]`).forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
@@ -104,7 +104,7 @@ if (hero) {
     hero.muted = !on;
     if (on) { hero.currentTime = 0; hero.play().catch(() => {}); }
     soundBtn.setAttribute('aria-pressed', on);
-    soundBtn.textContent = on ? '🔊 Sonido activado' : '🔇 Activar sonido';
+    soundBtn.textContent = on ? '🔊 Sound on' : '🔇 Turn sound on';
   });
 }
 
@@ -168,7 +168,7 @@ $$('[data-buy]').forEach((a) => {
     a.href = CONFIG.buyUrl;
     a.rel = 'noopener';
   } else {
-    a.addEventListener('click', (e) => { e.preventDefault(); toast('Vista previa: el enlace de pago aún no está conectado.'); });
+    a.addEventListener('click', (e) => { e.preventDefault(); toast('Preview: the payment link isn’t connected yet.'); });
   }
 });
 

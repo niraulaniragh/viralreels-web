@@ -389,7 +389,7 @@ mark {
   .cmp-row { grid-template-columns: 1fr; }
   .cmp-row > * { padding: 4px 20px; }
   .cmp-row b { padding-top: 18px; }
-  .cmp-row span:nth-child(2)::before { content: 'A mano: '; font-weight: 700; color: var(--ink2); }
+  .cmp-row span:nth-child(2)::before { content: 'By hand: '; font-weight: 700; color: var(--ink2); }
   .cmp-row span:last-child { background: transparent; padding-bottom: 18px; }
   .price { padding: 26px 22px 28px; box-shadow: 7px 7px 0 var(--ink); }
   .amount span { font-size: 64px; }
