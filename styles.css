@@ -116,7 +116,14 @@ mark {
 .trust { display: flex; flex-wrap: wrap; gap: 8px 22px; list-style: none; padding: 0; margin: 26px 0 0; font-weight: 600; font-size: 15px; color: var(--ink); }
 .trust li::before { content: '✓'; color: var(--ok); font-weight: 900; margin-right: 7px; }
 
-.hero-demo { position: relative; min-height: 660px; display: grid; place-items: center end; padding-right: 30px; }
+.hero-demo { position: relative; min-height: 720px; display: grid; place-items: end; padding: 0 30px 52px 0; }
+.langs {
+  position: absolute; top: 14px; right: 186px; transform: translateX(50%); z-index: 4; /* centred over the phone */
+  display: flex; gap: 4px; padding: 5px; border-radius: 999px;
+  background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.langs button { min-height: 40px; padding: 0 20px; border: 0; border-radius: 999px; cursor: pointer; font: 800 15px/1 var(--head); letter-spacing: -0.01em; background: transparent; color: var(--ink); }
+.langs button.on { background: var(--accent); color: #fff; }
 .phone {
   position: relative; width: 312px; aspect-ratio: 9 / 16; padding: 10px; border-radius: 46px; background: var(--ink);
   box-shadow: 0 40px 80px -30px rgba(50,30,10,.55), 0 0 0 1px rgba(0,0,0,.4), inset 0 0 0 2px #3a332c;
@@ -159,7 +166,7 @@ mark {
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .notif {
-  position: absolute; top: 40px; right: -6px; width: 268px; z-index: 3;
+  position: absolute; top: 100px; right: -6px; width: 268px; z-index: 3;
   background: rgba(255,253,248,.97); border-radius: 20px; padding: 13px 15px 14px;
   box-shadow: 0 24px 50px -20px rgba(50,30,10,.45), 0 0 0 1px rgba(0,0,0,.05);
   opacity: 0; transform: translateY(-12px) scale(.96); transition: opacity .35s ease, transform .35s cubic-bezier(.2,1.4,.4,1);
@@ -354,10 +361,11 @@ mark {
   .lead { margin-inline: auto; }
   .cta-row, .trust { justify-content: center; }
   .hero-demo { min-height: 0; padding: 6px 0 0; display: flex; flex-direction: column; align-items: center; }
+  .langs { position: static; transform: none; margin-bottom: 20px; }
   .phone { order: 1; }
   .ab { order: 2; position: static; margin-top: 20px; }
   .term { order: 3; position: relative; left: auto; bottom: auto; width: min(100%, 380px); margin-top: 18px; font-size: 12.5px; }
-  .notif { top: 30px; right: auto; left: 50%; width: 250px; transform: translate(-50%, -12px) scale(.96); }
+  .notif { top: 104px; right: auto; left: 50%; width: 250px; transform: translate(-50%, -12px) scale(.96); }
   .notif.show { transform: translate(-50%, 0); }
   .how, .grid3 { grid-template-columns: 1fr 1fr; }
   .split { grid-template-columns: 1fr; gap: 40px; }

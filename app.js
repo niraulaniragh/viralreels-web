@@ -78,21 +78,27 @@ if (themesEl) {
   }).join('');
 }
 
-/* ── Hero: A/B openings and sound ───────────────────────────────────────── */
+/* ── Hero: language (Spanish/English), A/B openings and sound ───────────────────────────────────────── */
 const hero = $('#heroVideo');
 const soundBtn = $('#soundBtn');
 const notifSub = $('.notif-sub');
-const HOOKS = { a: '«Tienes un agujero en la vista»', b: '«Tu cerebro te esconde algo»' };
+const REELS = { // one reel per language, each with its two openings
+  es: { file: 'punto-ciego', label: 'Reel de ejemplo en español: el punto ciego del ojo', a: '«Tienes un agujero en la vista»', b: '«Tu cerebro te esconde algo»' },
+  en: { file: 'blind-spot', label: 'Reel de ejemplo en inglés: el punto ciego del ojo', a: '“There’s a hole in your vision”', b: '“Your brain is hiding something”' },
+};
 if (hero) {
   hero.play().catch(() => {});
-  $$('[data-ab]').forEach((b) => b.addEventListener('click', () => {
-    const v = b.dataset.ab;
-    $$('[data-ab]').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
-    hero.poster = `media/punto-ciego-${v}.jpg`;
-    hero.src = `media/punto-ciego-${v}.mp4?v=2`; // raise ?v= (here and in index.html) when a video changes
+  const pick = { lang: 'es', ab: 'a' };
+  ['lang', 'ab'].forEach((kind) => $$(`[data-${kind}]`).forEach((b) => b.addEventListener('click', () => {
+    pick[kind] = b.dataset[kind];
+    $$(`[data-${kind}]`).forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    const reel = REELS[pick.lang];
+    hero.poster = `media/${reel.file}-${pick.ab}.jpg`;
+    hero.src = `media/${reel.file}-${pick.ab}.mp4?v=2`; // raise ?v= (here and in index.html) when a video changes
+    hero.setAttribute('aria-label', reel.label);
     hero.play().catch(() => {});
-    if (notifSub) notifSub.textContent = HOOKS[v];
-  }));
+    if (notifSub) { notifSub.textContent = reel[pick.ab]; notifSub.lang = pick.lang; }
+  })));
   soundBtn.addEventListener('click', () => {
     const on = hero.muted;
     hero.muted = !on;
