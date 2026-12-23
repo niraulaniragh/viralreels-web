@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ViralReels — un reel cada día, mientras duermes</title>
+  <meta name="description" content="Tú das la idea. ViralReels investiga, escribe, pone la voz, dibuja cada escena y monta el reel en tu Mac. Lo apruebas desde el móvil y se publica en Instagram y Facebook. Pago único de 79 €.">
+  <meta name="theme-color" content="#f3ede2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ViralReels — un reel cada día, mientras duermes">
+  <meta property="og:description" content="Tú das la idea; ViralReels hace el reel entero en tu Mac. Pago único de 79 €.">
+  <meta property="og:url" content="https://viralreels.fun/">
+  <meta property="og:image" content="https://viralreels.fun/media/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://viralreels.fun/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="ViralReels, inicio">
+      <span class="bit" data-bit="idle" aria-hidden="true"></span>
+      <span>ViralReels</span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#ejemplos">Ejemplos</a>
+      <a href="#como">Cómo funciona</a>
+      <a href="#incluye">Qué hace</a>
+      <a href="#precio">Precio</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-sm" href="#precio">Ver el precio</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="chip"><span class="dot"></span> Para Mac · Funciona con Claude Code</p>
+        <h1>Un reel cada día, <mark>mientras duermes</mark>.</h1>
+        <p class="lead">Escribe una idea. ViralReels busca las fuentes, escribe el guion, pone la voz, dibuja cada escena y monta el vídeo. Te llega al móvil: lo apruebas y se publica.</p>
+        <div class="cta-row">
+          <a class="btn" href="#precio">Ver el precio</a>
+          <a class="btn btn-ghost" href="#como">Ver cómo funciona</a>
+        </div>
+        <ul class="trust">
+          <li>Pago único</li>
+          <li>Reels ilimitados</li>
+          <li>Voz incluida</li>
+        </ul>
+      </div>
+
+      <div class="hero-demo" aria-label="Demostración: de una idea a un reel terminado">
+        <div class="term" aria-hidden="true">
+          <div class="term-bar"><i></i><i></i><i></i><span>Terminal</span></div>
+          <div class="term-body">
+            <p class="cmd"><span class="pr">$</span> <span class="typed" data-text='./make-reel "el punto ciego del ojo"'></span><span class="caret"></span></p>
+            <ol class="steps">
+              <li>Busca y comprueba las fuentes</li>
+              <li>Escribe el guion y dos aperturas</li>
+              <li>Pone la voz</li>
+              <li>Dibuja cada escena</li>
+              <li>Añade sonido y subtítulos</li>
+              <li>Revisa el vídeo y lo corrige</li>
+              <li class="sent">Enviado a tu móvil para aprobar</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="phone">
+          <div class="phone-screen">
+            <video id="heroVideo" src="media/punto-ciego-a.mp4?v=2" poster="media/punto-ciego-a.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Reel de ejemplo: el punto ciego del ojo"></video>
+            <button class="sound" id="soundBtn" type="button" aria-pressed="false">🔇 Activar sonido</button>
+          </div>
+        </div>
+
+        <div class="ab" role="group" aria-label="Elige la apertura">
+          <span>Apertura</span>
+          <button type="button" class="on" data-ab="a" aria-pressed="true">A</button>
+          <button type="button" data-ab="b" aria-pressed="false">B</button>
+        </div>
+
+        <div class="notif" aria-hidden="true">
+          <div class="notif-top"><span class="bit bit-xs" data-bit="idle"></span><b>ViralReels</b><span class="muted">ahora</span></div>
+          <p class="notif-title">🎬 Tu reel está listo</p>
+          <p class="notif-sub">«Tienes un agujero en la vista»</p>
+          <div class="notif-btns"><span>✅ Aprobar</span><span>✅ B</span><span>❌ Descartar</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXAMPLES -->
+  <section class="sec" id="ejemplos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Ejemplos</p>
+        <h2>Hechos con ViralReels.</h2>
+        <p class="sub">Una idea cada uno. Toca un reel para verlo con sonido.</p>
+      </div>
+    </div>
+    <div class="reels-row reveal" id="gallery">
+      <button class="reel-card" data-video="media/punto-ciego-a.mp4?v=2"><img src="media/g-punto-ciego.jpg" alt="Tienes un agujero en la vista" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">El punto ciego</span></button>
+      <button class="reel-card" data-video="media/cafe.mp4"><img src="media/g-cafe.jpg" alt="El café no te da energía" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">El café y tu cerebro</span></button>
+      <button class="reel-card" data-video="media/aviones.mp4"><img src="media/g-aviones.jpg" alt="¿Por qué casi todos los aviones son blancos?" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">Aviones blancos</span></button>
+      <button class="reel-card" data-video="media/hielo.mp4"><img src="media/g-hielo.jpg" alt="El hielo no debería flotar" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">Por qué flota el hielo</span></button>
+      <button class="reel-card" data-video="media/movil-gps.mp4"><img src="media/g-movil-gps.jpg" alt="Tu móvil sabe dónde estás sin internet" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">GPS sin internet</span></button>
+      <button class="reel-card" data-video="media/bombilla.mp4"><img src="media/g-bombilla.jpg" alt="Esta bombilla tira tu dinero" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">Bombillas LED</span></button>
+      <button class="reel-card" data-video="media/bateria.mp4"><img src="media/g-bateria.jpg" alt="Tenía batería y se apagó" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">El móvil y el frío</span></button>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="sec story-sec" id="historia">
+    <div class="wrap story reveal">
+      <div>
+        <p class="kicker">Historias interactivas</p>
+        <h2>Tu público decide <mark>qué pasa</mark>.</h2>
+        <p class="lead"><b>Seis fotos</b> es un misterio en seis episodios. Cada episodio termina con dos opciones, y la que gana en los comentarios es la que ocurre en el siguiente.</p>
+        <ul class="opts">
+          <li><i>A</i> Dejo una cámara grabando</li>
+          <li><i>B</i> Me escondo en el clóset</li>
+        </ul>
+        <p class="small">Alguien le tomó una foto mientras dormía. Y vive solo.</p>
+      </div>
+      <button class="reel-card story-card" data-video="media/seis-fotos-1.mp4?v=2"><img src="media/g-seis-fotos-1.jpg" alt="Seis fotos, episodio 1" loading="lazy"><span class="play" aria-hidden="true"></span><span class="reel-t">Seis fotos · Episodio 1</span></button>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="sec" id="como">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Cómo funciona</p>
+        <h2>Tú das la idea y lo apruebas.<br><mark>Lo demás</mark> lo hace solo.</h2>
+      </div>
+      <ol class="how">
+        <li class="card reveal">
+          <span class="num">1</span>
+          <h3>Abre la carpeta</h3>
+          <p>La instalas una vez con <code>./instalar</code> (10 minutos, o 20–30 con la voz natural) y la abres con Claude Code. Todo lo que hace falta va dentro.</p>
+        </li>
+        <li class="card reveal">
+          <span class="num">2</span>
+          <h3>Dale una idea</h3>
+          <p>Escribe <em>«hazme un reel sobre por qué el hielo flota»</em>. O deja que el piloto automático elija temas de tu nicho cada noche.</p>
+        </li>
+        <li class="card reveal">
+          <span class="num">3</span>
+          <h3>Apruébalo desde el móvil</h3>
+          <p>Te llega con tres botones: <b>Aprobar</b>, <b>B</b> (la otra apertura) o <b>Descartar</b>. Al aprobarlo se programa en Instagram y Facebook en tu siguiente hueco libre.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="sec" id="incluye">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Qué hace por ti</p>
+        <h2>Todo el trabajo de un reel, <mark>hecho</mark>.</h2>
+      </div>
+      <div class="grid3">
+        <article class="feat reveal"><span class="ico">🔎</span><h3>Investiga</h3><p>Busca fuentes y comprueba cada dato antes de escribir. Nada de números inventados.</p></article>
+        <article class="feat reveal"><span class="ico">✍️</span><h3>Escribe</h3><p>Un guion corto que engancha, y dos aperturas distintas para probar cuál funciona mejor.</p></article>
+        <article class="feat reveal"><span class="ico">🎙</span><h3>Pone la voz</h3><p>Una voz natural hecha en tu propio Mac, gratis y sin límites. ¿No te gusta? Pide otra: más grave, más rápida o una nueva. O usa la tuya.</p></article>
+        <article class="feat reveal"><span class="ico">✏️</span><h3>Dibuja cada escena</h3><p>Escenas dibujadas a medida, cientos de modelos 3D reales y pantallas animadas.</p></article>
+        <article class="feat reveal"><span class="ico">🔊</span><h3>Sonido y subtítulos</h3><p>Efectos en el momento justo y subtítulos palabra a palabra, sincronizados con la voz.</p></article>
+        <article class="feat reveal"><span class="ico">🔁</span><h3>Se revisa solo</h3><p>Mira el vídeo terminado fotograma a fotograma y corrige lo que esté mal antes de enseñártelo.</p></article>
+        <article class="feat reveal"><span class="ico">🌙</span><h3>Piloto automático</h3><p>Cada noche elige temas de tu nicho y hace los reels. Te levantas con la semana preparada.</p></article>
+        <article class="feat reveal"><span class="ico">💬</span><h3>Contesta comentarios</h3><p>Responde con tu tono, oculta el spam y te avisa de lo delicado en vez de contestarlo.</p></article>
+        <article class="feat reveal"><span class="ico">🗳</span><h3>Series interactivas</h3><p>Historias por episodios que terminan en «comenta A o B». Gana la opción más votada.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW + DELIVERABLES -->
+  <section class="sec">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="kicker">Por cada idea</p>
+        <h2>Cinco archivos, listos para publicar.</h2>
+        <ul class="files">
+          <li><span class="f-ico">🎞</span><div><b>El reel</b><small>Vídeo vertical con voz, sonido y subtítulos</small></div></li>
+          <li><span class="f-ico f-b">B</span><div><b>La versión B</b><small>El mismo reel con otra apertura, para probar</small></div></li>
+          <li><span class="f-ico">🖼</span><div><b>La portada</b><small>Para que tu perfil se vea ordenado</small></div></li>
+          <li><span class="f-ico">📝</span><div><b>El texto del post</b><small>Con sus hashtags, listo para pegar o publicar solo</small></div></li>
+          <li><span class="f-ico">🔍</span><div><b>La hoja de revisión</b><small>Todo el vídeo en una imagen, para revisarlo de un vistazo</small></div></li>
+        </ul>
+      </div>
+      <figure class="sheet reveal">
+        <img src="media/revision.jpg?v=2" alt="Hoja de revisión del reel del punto ciego: ocho fotogramas con su tiempo" loading="lazy">
+        <figcaption>Hoja de revisión real del reel del punto ciego.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STYLES -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Estilos</p>
+        <h2>13 estilos, y <mark>Bit</mark>.</h2>
+        <p class="sub">Elige uno fijo o deja que elija el que mejor va con cada tema. Bit, la mascota, se puede quitar o cambiar por la tuya.</p>
+      </div>
+      <div class="themes reveal" id="themes"></div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="sec" id="por-que">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Por qué ViralReels</p>
+        <h2>A mano, o con una frase.</h2>
+      </div>
+      <div class="compare reveal">
+        <div class="cmp-head"><span></span><span>A mano</span><span>Con ViralReels</span></div>
+        <div class="cmp-row"><b>Guion</b><span>Buscar datos, comprobarlos y escribir</span><span>Una frase con tu idea</span></div>
+        <div class="cmp-row"><b>Voz</b><span>Grabarte, repetir tomas, limpiar el audio</span><span>Incluida (o la tuya, si quieres)</span></div>
+        <div class="cmp-row"><b>Visuales</b><span>Buscar imágenes y montarlas en un editor</span><span>Dibujados y animados para cada frase</span></div>
+        <div class="cmp-row"><b>Subtítulos</b><span>Sincronizarlos uno a uno</span><span>Palabra a palabra, automáticos</span></div>
+        <div class="cmp-row"><b>Publicar</b><span>Pasarlo al móvil, subirlo, pegar el texto</span><span>Lo apruebas y se programa</span></div>
+        <div class="cmp-row"><b>Mañana</b><span>Vuelta a empezar</span><span>El piloto automático ya lo hizo</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="sec" id="precio">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Precio</p>
+        <h2>Un solo pago. Reels sin límite.</h2>
+      </div>
+      <div class="price-wrap reveal">
+        <div class="price card">
+          <div class="price-top">
+            <div>
+              <h3>ViralReels</h3>
+              <p class="muted">La carpeta completa, con un solo pago</p>
+            </div>
+            <span class="bit bit-lg" data-bit="cheer" aria-hidden="true"></span>
+          </div>
+          <p class="amount"><span>79 €</span><small>pago único</small></p>
+          <span class="btn btn-block btn-soon">Muy pronto</span>
+          <ul class="checks">
+            <li>Reels ilimitados, hechos en tu propio Mac</li>
+            <li>Guion investigado y dos aperturas por reel</li>
+            <li>Cuatro voces naturales incluidas, las que inventes, o la tuya</li>
+            <li>Escenas dibujadas, 3D y animadas, con sonido y subtítulos</li>
+            <li>Aprobación desde el móvil y publicación en Instagram y Facebook</li>
+            <li>Piloto automático cada noche</li>
+            <li>Respuestas a comentarios y series interactivas</li>
+            <li>13 estilos, música y sonidos originales</li>
+            <li>Guía paso a paso en español</li>
+          </ul>
+        </div>
+        <aside class="need card">
+          <h3>Lo que necesitas</h3>
+          <ul>
+            <li><b>Un Mac</b> con internet (Apple Silicon o Intel).</li>
+            <li><b>Claude Code</b> con un plan de pago de Claude (Pro o superior). Lo contratas aparte con Anthropic.</li>
+            <li>Para la voz natural: chip Apple (M1 o posterior) y unos 9 GB libres.</li>
+            <li>Opcional y gratis: Telegram para aprobar desde el móvil, y una cuenta profesional de Instagram para publicar solo.</li>
+          </ul>
+          <p class="muted small">Licencia para una persona o un negocio de hasta 3 personas. Los vídeos que hagas son tuyos.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="preguntas">
+    <div class="wrap narrow">
+      <div class="sec-head reveal">
+        <p class="kicker">Preguntas</p>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>¿Qué es ViralReels exactamente?</summary><p>Una carpeta que instalas en tu Mac. Dentro va el método, el motor de vídeo, la voz, la música, los sonidos y los modelos 3D. Claude Code (el asistente de Anthropic) la usa para hacer cada reel de principio a fin: investiga, escribe, pone la voz, dibuja, monta y revisa.</p></details>
+        <details><summary>¿Qué necesito?</summary><p>Un Mac (Apple Silicon o Intel) con internet y unos 3 GB libres, y Claude Code con un plan de pago de Claude (Pro o superior), que contratas aparte con Anthropic. Para la voz natural: un Mac con chip Apple (M1 o posterior), unos 9 GB libres más y, mejor, 16 GB de RAM.</p></details>
+        <details><summary>¿Funciona en Windows?</summary><p>No. De momento ViralReels es solo para Mac.</p></details>
+        <details><summary>¿Tengo que saber programar?</summary><p>No. Abres Terminal, escribes <code>./instalar</code> y sigues la guía paso a paso, en español. Después le pides los reels a Claude con tus palabras: «hazme un reel sobre…».</p></details>
+        <details><summary>¿Cuánto tarda cada reel?</summary><p>Unos minutos, mientras haces otra cosa. La primera vez, la voz natural lee y comprueba cada frase (más o menos un minuto por frase). Si después pides cambios, se vuelve a montar mucho más rápido.</p></details>
+        <details><summary>¿Hay cuotas mensuales?</summary><p>ViralReels se paga una vez. Lo único mensual es tu plan de Claude, que pagas a Anthropic. La voz natural, la música, los sonidos y Telegram son gratis. Las voces premium de ElevenLabs son opcionales y de pago.</p></details>
+        <details><summary>¿Tengo que salir en cámara o grabar mi voz?</summary><p>No. La voz va incluida y los visuales se dibujan solos. Si quieres, puedes poner tu propia voz: grabas el guion en el móvil y ViralReels la limpia, la corta por escenas y sincroniza los subtítulos.</p></details>
+        <details><summary>¿Y si no me gusta la voz?</summary><p>La cambias con tus palabras: «ponla más grave», «que hable más rápido» o «quiero una mujer mexicana, alegre, de unos 30 años». Vienen cuatro voces incluidas, puedes inventar otras a partir de una descripción (con una descarga extra de 4,2 GB) o usar la tuya.</p></details>
+        <details><summary>¿Publica algo sin que yo lo vea?</summary><p>No. Cada reel te llega al móvil y solo se programa cuando lo apruebas. Para publicar solo necesitas una cuenta profesional de Instagram y, si quieres publicar también en Facebook, una página.</p></details>
+        <details><summary>¿Puedo dejarlo en automático?</summary><p>Sí. El piloto automático elige temas de tu nicho cada noche y hace los reels. El Mac tiene que estar encendido, enchufado y con la tapa abierta. Por la mañana los apruebas desde el móvil.</p></details>
+        <details><summary>¿En qué idiomas hace los reels?</summary><p>En español por defecto. También en inglés, francés, alemán, portugués, italiano y otros: se cambia con un ajuste.</p></details>
+        <details><summary>¿Los vídeos son míos?</summary><p>Sí. Puedes publicarlos y monetizarlos en tus cuentas o en las de tus clientes. Lo que no puedes es revender ni compartir la carpeta.</p></details>
+        <details><summary>¿Me garantiza que mis reels se hagan virales?</summary><p>No, y desconfía de quien te lo garantice. ViralReels te da reels bien investigados, bien dibujados y con dos aperturas para probar. Las visitas dependen de tu tema, de tu constancia y de cada plataforma.</p></details>
+        <details><summary>¿Puedo usar mi propia mascota o música?</summary><p>La música y los sonidos incluidos son originales y libres para tus vídeos. Bit, la mascota, se puede quitar o cambiar por la tuya (una imagen PNG). Si usas otra música, que sea una que tengas derecho a usar.</p></details>
+        <details><summary>¿Para cuántas personas es la licencia?</summary><p>Para una persona o un negocio de hasta 3 personas. Si tu empresa tiene 4 o más, el motor de vídeo (Remotion) pide su propia licencia de empresa.</p></details>
+        <details><summary>¿Hay reembolso?</summary><p>No por cambio de opinión: es una descarga inmediata y, al comprar, aceptas que pierdes el derecho de desistimiento de 14 días. Antes de comprar, mira los ejemplos y comprueba que tienes todo lo necesario. Si la carpeta tiene un defecto o no es lo que se describe, lo arreglamos gratis; si no tiene arreglo, te corresponde lo que marca la ley, incluida la devolución del dinero.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap final-in reveal">
+      <span class="bit bit-xl" data-bit="wave" aria-hidden="true"></span>
+      <h2>Tu primer reel, <mark>esta noche</mark>.</h2>
+      <p class="lead">Instálalo hoy, dale una idea y mañana lo apruebas desde el móvil.</p>
+      <span class="btn btn-soon">Muy pronto</span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo" href="#top"><span class="bit" data-bit="idle" aria-hidden="true"></span><span>ViralReels</span></a>
+      <p class="muted small">Un reel cada día, mientras duermes.</p>
+    </div>
+    <div class="small muted foot-legal">
+      <p>Claude y Claude Code son marcas de Anthropic. Instagram y Facebook son marcas de Meta. ViralReels no está afiliado a ninguna de ellas.</p>
+      <p>Esta web no usa cookies.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="player" id="player" aria-label="Reel">
+  <button class="close" type="button" aria-label="Cerrar">✕</button>
+  <video controls playsinline preload="none"></video>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
