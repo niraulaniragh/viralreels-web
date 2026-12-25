@@ -56,14 +56,14 @@ code { font: 600 .84em var(--mono); background: rgba(22,26,43,.09); color: var(-
 .nav-links a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
 
 /* The top of the page is a street of the town */
-.hero { margin-top: -72px; padding: 104px 0 0; background: var(--sky) url(media/hero.jpg) 50% 100% / cover no-repeat; }
+.hero { margin-top: -72px; padding: 104px 0 0; background: var(--sky) url(media/hero.jpg?v=2) 50% 100% / cover no-repeat; }
 .hero-in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 40px; min-height: 890px; }
 .hero-copy { padding-top: 18px; }
 .chip { display: inline-block; font-weight: 800; font-size: 15px; color: var(--ink); background: #fff; border-radius: 10px; padding: 7px 13px; }
 h1.cap { font-size: clamp(47px, 6.3vw, 86px); line-height: 1.02; margin: 18px 0 0; max-width: 8.6em; text-wrap: balance; }
 /* what Leo says */
 .says { position: relative; background: #fff; border-radius: 26px; padding: 22px 24px 26px; margin-top: 26px; max-width: 590px; box-shadow: 0 18px 30px -18px rgba(22,26,43,.55); }
-.says::after { content: ''; position: absolute; left: 372px; top: 100%; border: solid transparent; border-width: 26px 6px 0 30px; border-top-color: #fff; }
+.says::after { content: ''; position: absolute; left: 452px; top: 100%; border: solid transparent; border-width: 26px 6px 0 30px; border-top-color: #fff; }
 .lead { font-size: 19px; line-height: 1.5; font-weight: 700; color: var(--ink); }
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
 .phone { justify-self: center; align-self: start; margin-top: 40px; width: 330px; aspect-ratio: 9 / 16; padding: 10px; border-radius: 48px; background: var(--ink); box-shadow: 0 34px 50px -18px rgba(22,26,43,.62); }
@@ -121,10 +121,18 @@ h1.cap { font-size: clamp(47px, 6.3vw, 86px); line-height: 1.02; margin: 18px 0 
 .play-ico::before { content: ''; margin: -7px 0 0 9px; border-left: 34px solid var(--ink); border-block: 21px solid transparent; }
 .play.on .play-ico::before { margin: -7px 0 0; width: 30px; height: 36px; border: solid var(--ink); border-width: 0 11px; }
 .play:active .play-ico { transform: translateY(4px); }
-.bars { display: flex; align-items: center; gap: 4px; height: 58px; width: 100%; max-width: 420px; }
-.bars i { flex: 1; min-width: 2px; border-radius: 3px; background: #5a62a3; }
+.bars { display: flex; align-items: center; gap: clamp(1px, .5vw, 4px); height: 58px; width: 100%; max-width: 420px; }
+.bars i { flex: 1; min-width: 1px; border-radius: 3px; background: #5a62a3; }
 .bars .on { background: var(--sun); }
 .play-t { font: 700 21px/1 var(--head); }
+
+/* Music */
+.tunes-h { color: #fff; margin: 34px 0 14px; font-size: 22px; }
+.tunes { display: flex; flex-wrap: wrap; gap: 10px; }
+.tunes button { font: 700 17px/1 var(--head); color: #fff; background: #3a4078; border: 0; border-radius: 13px; padding: 13px 16px 16px; cursor: pointer; box-shadow: inset 0 -4px 0 #23285a; }
+.tunes button::before { content: '▶'; font-size: 11px; margin-right: 8px; vertical-align: 2px; color: var(--sun); }
+.tunes .on { background: var(--sun); color: var(--ink); box-shadow: inset 0 -4px 0 var(--sun-d); }
+.tunes .on::before { content: '❚❚'; color: var(--ink); font-size: 10px; letter-spacing: 1px; }
 
 /* Inside */
 .cast { width: 100%; border-radius: 30px; box-shadow: 0 26px 44px -24px rgba(16,56,10,.75); }
@@ -178,7 +186,7 @@ h1.cap { font-size: clamp(47px, 6.3vw, 86px); line-height: 1.02; margin: 18px 0 
 
 @media (max-width: 980px) {
   .nav-links { display: none; } .nav .btn { margin-left: auto; }
-  .hero { padding-top: 84px; background: linear-gradient(var(--sky) calc(100% - 621px), rgba(142,203,255,0) calc(100% - 380px)), var(--sky) url(media/hero.jpg) 50% 100% / auto 620px no-repeat; }
+  .hero { padding-top: 84px; background: linear-gradient(var(--sky) calc(100% - 621px), rgba(142,203,255,0) calc(100% - 380px)), var(--sky) url(media/hero.jpg?v=2) 50% 100% / auto 620px no-repeat; }
   .hero-in { grid-template-columns: 1fr; gap: 30px; }
   .phone { margin: 0 0 60px; } .says { max-width: 640px; } .says::after { display: none; }
   .rules, .proof, .voice, .split, .get { grid-template-columns: minmax(0, 1fr); gap: 34px; }

@@ -11,7 +11,7 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const demo = $('#demo'), sound = $('#sound'), narrator = new Audio();
 function setSound(on, restart) {
   demo.muted = !on;
-  if (on) { narrator.pause(); proof.pause(); }
+  if (on) { narrator.pause(); proof.pause(); tune.pause(); }
   if (on && restart) demo.currentTime = 0;
   demo.play().catch(() => {});
   sound.setAttribute('aria-pressed', on);
@@ -61,6 +61,21 @@ for (const e of ['play', 'pause', 'ended']) narrator.addEventListener(e, () => {
   label.textContent = on ? 'Pause' : 'Hear the narrator';
   if (e === 'ended') { narrator.currentTime = 0; mark(); }
 });
+
+/* ── The music ──────────────────────────────────────────────────────────── */
+const tune = new Audio();
+const tunes = $$('[data-tune]');
+const showTune = () => tunes.forEach((b) => { const on = !tune.paused && !tune.ended && tune.dataset.name === b.dataset.tune; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+tunes.forEach((b) => b.addEventListener('click', () => {
+  if (!tune.paused && tune.dataset.name === b.dataset.tune) { tune.pause(); return; }
+  setSound(false); proof.pause(); narrator.pause();
+  tune.dataset.name = b.dataset.tune;
+  tune.src = `media/music/${b.dataset.tune}.m4a?v=1`;
+  tune.play().catch(() => toast('The sound couldn’t be played.'));
+}));
+for (const e of ['play', 'pause', 'ended']) tune.addEventListener(e, showTune);
+narrator.addEventListener('play', () => tune.pause());
+proof.addEventListener('play', () => tune.pause());
 
 /* ── Buy button and header ──────────────────────────────────────────────── */
 let timer;

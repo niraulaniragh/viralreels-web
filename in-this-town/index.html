@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="town.css?v=6">
+  <link rel="stylesheet" href="town.css?v=8">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -35,7 +35,7 @@
     <nav class="nav-links" aria-label="Main">
       <a href="#rules">Rules</a>
       <a href="#how">How it works</a>
-      <a href="#voice">Narrator</a>
+      <a href="#voice">Voice and music</a>
       <a href="#inside">What’s inside</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -61,7 +61,7 @@
       </div>
       <div class="phone">
         <div class="phone-screen">
-          <video id="demo" src="media/one-undo.mp4?v=3" poster="media/one-undo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Demo video, One Undo: in this town, everybody gets one undo"></video>
+          <video id="demo" src="media/one-undo.mp4?v=4" poster="media/one-undo.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Demo video, One Undo: in this town, everybody gets one undo"></video>
           <button class="sound" id="sound" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="off" d="m17 9 5 6m0-6-5 6"/><path class="on" d="M17 8.500a5 5 0 0 1 0 7M19.500 5.500a9 9 0 0 1 0 13"/></svg><span>Turn sound on</span></button>
         </div>
       </div>
@@ -77,20 +77,20 @@
       </div>
       <div class="rules">
         <figure class="stage" aria-live="polite">
-          <img id="stageImg" src="media/town-suburb.jpg" alt="A block character in a sunny suburb" width="720" height="900">
+          <img id="stageImg" src="media/town-suburb.jpg?v=2" alt="A block character in a sunny suburb" width="720" height="900">
           <figcaption class="cap"><span>In this town,</span> <b id="stageRule">everybody gets one undo</b></figcaption>
         </figure>
         <div class="towns-side">
           <div class="towns" role="group" aria-label="Kinds of town">
-            <button type="button" class="on" aria-pressed="true" data-town="suburb" data-rule="everybody gets one undo"><img src="media/town-suburb.jpg" alt="" loading="lazy"><span>Suburb</span></button>
-            <button type="button" aria-pressed="false" data-town="snow" data-rule="a snowman melts when you forget it"><img src="media/town-snow.jpg" alt="" loading="lazy"><span>Snow</span></button>
-            <button type="button" aria-pressed="false" data-town="beach" data-rule="the sea returns one lost thing a day"><img src="media/town-beach.jpg" alt="" loading="lazy"><span>Beach</span></button>
-            <button type="button" aria-pressed="false" data-town="blossom" data-rule="a petal falls every time you lie"><img src="media/town-blossom.jpg" alt="" loading="lazy"><span>Blossom</span></button>
-            <button type="button" aria-pressed="false" data-town="autumn" data-rule="autumn lasts until you say sorry"><img src="media/town-autumn.jpg" alt="" loading="lazy"><span>Autumn</span></button>
-            <button type="button" aria-pressed="false" data-town="desert" data-rule="nobody is allowed to say no"><img src="media/town-desert.jpg" alt="" loading="lazy"><span>Desert</span></button>
-            <button type="button" aria-pressed="false" data-town="neon" data-rule="the signs can’t lie"><img src="media/town-neon.jpg" alt="" loading="lazy"><span>Neon city</span></button>
-            <button type="button" aria-pressed="false" data-town="spooky" data-rule="the last light must never go out"><img src="media/town-spooky.jpg" alt="" loading="lazy"><span>Spooky</span></button>
-            <button type="button" aria-pressed="false" data-town="village" data-rule="everybody swaps jobs at noon"><img src="media/town-village.jpg" alt="" loading="lazy"><span>Village</span></button>
+            <button type="button" class="on" aria-pressed="true" data-town="suburb" data-rule="everybody gets one undo"><img src="media/town-suburb.jpg?v=2" alt="" loading="lazy"><span>Suburb</span></button>
+            <button type="button" aria-pressed="false" data-town="snow" data-rule="a snowman melts when you forget it"><img src="media/town-snow.jpg?v=2" alt="" loading="lazy"><span>Snow</span></button>
+            <button type="button" aria-pressed="false" data-town="beach" data-rule="the sea returns one lost thing a day"><img src="media/town-beach.jpg?v=2" alt="" loading="lazy"><span>Beach</span></button>
+            <button type="button" aria-pressed="false" data-town="blossom" data-rule="a petal falls every time you lie"><img src="media/town-blossom.jpg?v=2" alt="" loading="lazy"><span>Blossom</span></button>
+            <button type="button" aria-pressed="false" data-town="autumn" data-rule="autumn lasts until you say sorry"><img src="media/town-autumn.jpg?v=2" alt="" loading="lazy"><span>Autumn</span></button>
+            <button type="button" aria-pressed="false" data-town="desert" data-rule="nobody is allowed to say no"><img src="media/town-desert.jpg?v=2" alt="" loading="lazy"><span>Desert</span></button>
+            <button type="button" aria-pressed="false" data-town="neon" data-rule="the signs can’t lie"><img src="media/town-neon.jpg?v=2" alt="" loading="lazy"><span>Neon city</span></button>
+            <button type="button" aria-pressed="false" data-town="spooky" data-rule="the last light must never go out"><img src="media/town-spooky.jpg?v=2" alt="" loading="lazy"><span>Spooky</span></button>
+            <button type="button" aria-pressed="false" data-town="village" data-rule="everybody swaps jobs at noon"><img src="media/town-village.jpg?v=2" alt="" loading="lazy"><span>Village</span></button>
           </div>
           <p class="cmd"><span aria-hidden="true">$</span> ./make-story "<span id="cmdRule">everybody gets one undo</span>"</p>
           <p class="note">Those are only examples: your rule can be anything. No ideas today? Type <code>./make-story</code> alone and it thinks of one.</p>
@@ -105,11 +105,11 @@
       <div>
         <h2>One line in.<br>This came out.</h2>
         <p class="cmd"><span aria-hidden="true">$</span> ./make-story "nobody is allowed to say no"</p>
-        <p>The folder wrote this story, looked at its own shots, changed the ones that didn’t work and made the video. It took 16 minutes on a MacBook Pro (M1 Pro), and nobody edited anything.</p>
+        <p>The folder wrote this story, looked at its own shots, changed the ones that didn’t work and made the video, all in 16 minutes on a MacBook Pro (M1 Pro). We only touched it later, to give it the new characters and music.</p>
         <p class="note">Every story comes out different, and some need a second try. You always watch it before you post it.</p>
       </div>
       <div class="phone phone-s">
-        <div class="phone-screen"><video id="proofVideo" src="media/never-say-no.mp4" poster="media/never-say-no.jpg" controls playsinline preload="none" aria-label="Second example, Never Say No: in this town, nobody is allowed to say no"></video></div>
+        <div class="phone-screen"><video id="proofVideo" src="media/never-say-no.mp4?v=2" poster="media/never-say-no.jpg?v=2" controls playsinline preload="none" aria-label="Second example, Never Say No: in this town, nobody is allowed to say no"></video></div>
       </div>
     </div>
   </section>
@@ -121,9 +121,9 @@
         <h2>You bring the rule. It builds the town.</h2>
       </div>
       <ol class="how">
-        <li><img src="media/f-install.jpg" alt="A block character opening a box" loading="lazy" width="900" height="640"><h3>Install it once</h3><p>Open Terminal in the folder and type <code>./install</code>. It takes about 10 minutes, or 20–30 with the narrator.</p></li>
-        <li><img src="media/f-story.jpg" alt="A teacher pointing at a blackboard that says Rule number 1" loading="lazy" width="900" height="640"><h3>Type a rule</h3><p>Claude writes a story of about a minute, plans around 50 shots and looks at every one of them before making the video.</p></li>
-        <li><img src="media/f-post.jpg" alt="A block character laughing at his phone" loading="lazy" width="900" height="640"><h3>Watch it, change it, post it</h3><p>“Make the ending sadder.” “Put it in the snow.” You get the video, the cover and the text for the post. You decide when to post it.</p></li>
+        <li><img src="media/f-install.jpg?v=2" alt="A block character opening a box" loading="lazy" width="900" height="640"><h3>Install it once</h3><p>Open Terminal in the folder and type <code>./install</code>. It takes about 10 minutes, or 20–30 with the narrator.</p></li>
+        <li><img src="media/f-story.jpg?v=2" alt="A teacher pointing at a blackboard that says Rule number 1" loading="lazy" width="900" height="640"><h3>Type a rule</h3><p>Claude writes a story of about a minute, plans around 50 shots and looks at every one of them before making the video.</p></li>
+        <li><img src="media/f-post.jpg?v=2" alt="A block character laughing at his phone" loading="lazy" width="900" height="640"><h3>Watch it, change it, post it</h3><p>“Make the ending sadder.” “Put it in the snow.” You get the video, the cover and the text for the post. You decide when to post it.</p></li>
       </ol>
     </div>
   </section>
@@ -137,11 +137,27 @@
         <p>It’s an original voice, invented for this folder. It doesn’t belong to any person or creator.</p>
         <p class="note">Not your taste? <code>./voice --pitch -2</code> makes it deeper, <code>./voice --speedup 1.2</code> calmer. You can also describe a new narrator, or record your own voice.</p>
       </div>
+      <div>
       <button class="play" type="button" id="playVoice" aria-pressed="false" data-src="media/narrator.m4a?v=1">
         <span class="play-ico" aria-hidden="true"></span>
         <span class="bars" id="bars" aria-hidden="true"></span>
         <span class="play-t">Hear the narrator</span>
       </button>
+      <h3 class="tunes-h">And ten pieces of music, one for each mood</h3>
+      <div class="tunes" role="group" aria-label="Hear the music">
+        <button type="button" data-tune="town" aria-pressed="false">Town</button>
+        <button type="button" data-tune="happy" aria-pressed="false">Happy</button>
+        <button type="button" data-tune="mystery" aria-pressed="false">Mystery</button>
+        <button type="button" data-tune="tense" aria-pressed="false">Tense</button>
+        <button type="button" data-tune="chase" aria-pressed="false">Chase</button>
+        <button type="button" data-tune="epic" aria-pressed="false">Epic</button>
+        <button type="button" data-tune="hype" aria-pressed="false">Hype</button>
+        <button type="button" data-tune="spooky" aria-pressed="false">Spooky</button>
+        <button type="button" data-tune="memory" aria-pressed="false">Memory</button>
+        <button type="button" data-tune="sad" aria-pressed="false">Sad</button>
+      </div>
+      <p class="note">All original, and yours to use in your videos. The music changes with the story and steps back while the narrator speaks.</p>
+      </div>
     </div>
   </section>
 
@@ -152,14 +168,14 @@
         <h2>A whole town in one folder.</h2>
         <p>Everything here was made for this folder: our own block people, sets, objects, music and sounds.</p>
       </div>
-      <img class="cast" src="media/cast.jpg" alt="Ten block characters in a row: a rocker, a grandmother, a chef, a kid, a boy in a blue hoodie, a teacher, a wizard, a police officer, a mayor and a boy with an afro" loading="lazy" width="1920" height="900">
+      <img class="cast" src="media/cast.jpg?v=2" alt="Ten block characters in a row: a rocker, a grandmother, a chef, a kid, a boy in a blue hoodie, a teacher, a wizard, a police officer, a mayor and a boy with an afro" loading="lazy" width="1920" height="480">
       <ul class="facts">
-        <li><img src="media/f-town.jpg" alt="The whole town seen from above" loading="lazy" width="760" height="540"><b>26 places</b><span>From a classroom to a secret lab, or the whole town from above.</span></li>
-        <li><img src="media/f-camera.jpg" alt="A boy running away from an angry crowd at sunset" loading="lazy" width="760" height="540"><b>88 movements</b><span>Run, hug, faint, floss, sneeze… alone or in a crowd of 40.</span></li>
-        <li><img src="media/f-faces.jpg" alt="Three characters: one laughing, one shocked and one crying" loading="lazy" width="760" height="540"><b>29 faces</b><span>They blink, look around and change on the exact word.</span></li>
-        <li><img src="media/f-objects.jpg" alt="A clock, a chest, a robot, a rocket, a trophy, a dog, a burger and a red button" loading="lazy" width="760" height="540"><b>140+ objects</b><span>If your story needs one that isn’t there, Claude builds it.</span></li>
-        <li><img src="media/f-light.jpg" alt="A boy walking with a red umbrella in a storm" loading="lazy" width="760" height="540"><b>11 kinds of light</b><span>Day, sunset, night, storm… with rain, snow, leaves or petals.</span></li>
-        <li><img src="media/f-stage.jpg" alt="A singer on a stage with speakers and a drum" loading="lazy" width="760" height="540"><b>51 sounds</b><span>And 6 pieces of music that change with the mood of the story.</span></li>
+        <li><img src="media/f-town.jpg?v=2" alt="The whole town seen from above" loading="lazy" width="760" height="540"><b>26 places</b><span>From a classroom to a secret lab, or the whole town from above.</span></li>
+        <li><img src="media/f-camera.jpg?v=2" alt="A boy running away from an angry crowd at sunset" loading="lazy" width="760" height="540"><b>88 movements</b><span>Run, hug, faint, floss, sneeze… alone or in a crowd of 40.</span></li>
+        <li><img src="media/f-faces.jpg?v=2" alt="Three characters: one laughing, one shocked and one crying" loading="lazy" width="760" height="540"><b>29 faces</b><span>They blink, look around and change on the exact word.</span></li>
+        <li><img src="media/f-objects.jpg?v=2" alt="A clock, a chest, a robot, a rocket, a trophy, a dog, a burger and a red button" loading="lazy" width="760" height="540"><b>140+ objects</b><span>If your story needs one that isn’t there, Claude builds it.</span></li>
+        <li><img src="media/f-light.jpg?v=2" alt="A boy walking with a red umbrella in a storm" loading="lazy" width="760" height="540"><b>11 kinds of light</b><span>Day, sunset, night, storm… with rain, snow, leaves or petals.</span></li>
+        <li><img src="media/f-stage.jpg?v=2" alt="A singer on a stage with speakers and a drum" loading="lazy" width="760" height="540"><b>51 sounds</b><span>Press, run, knock, crash… most of them come in by themselves.</span></li>
       </ul>
       <p class="under">Mix 15 hairstyles, 16 hats and 12 outfits to make your own cast. They look the same in every part of the story.</p>
     </div>
@@ -182,7 +198,7 @@
         <p>People asking for part 2? <code>./make-story --part-2 one-undo</code> goes back to the same town with the same people.</p>
       </div>
       <figure class="sheet">
-        <img src="media/sheet.jpg" alt="The shots of the demo video One Undo, in order, in one image" loading="lazy">
+        <img src="media/sheet.jpg?v=2" alt="The shots of the demo video One Undo, in order, in one image" loading="lazy">
         <figcaption>The first 24 shots of “One Undo”, the video at the top of this page.</figcaption>
       </figure>
     </div>
@@ -266,6 +282,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="town.js?v=4"></script>
+<script src="town.js?v=5"></script>
 </body>
 </html>
