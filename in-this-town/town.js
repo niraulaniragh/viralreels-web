@@ -70,7 +70,7 @@ tunes.forEach((b) => b.addEventListener('click', () => {
   if (!tune.paused && tune.dataset.name === b.dataset.tune) { tune.pause(); return; }
   setSound(false); proof.pause(); narrator.pause();
   tune.dataset.name = b.dataset.tune;
-  tune.src = `media/music/${b.dataset.tune}.m4a?v=1`;
+  tune.src = `media/music/${b.dataset.tune}.m4a?v=2`;
   tune.play().catch(() => toast('The sound couldn’t be played.'));
 }));
 for (const e of ['play', 'pause', 'ended']) tune.addEventListener(e, showTune);
