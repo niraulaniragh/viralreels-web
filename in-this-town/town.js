@@ -11,7 +11,7 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const demo = $('#demo'), sound = $('#sound'), narrator = new Audio();
 function setSound(on, restart) {
   demo.muted = !on;
-  if (on) narrator.pause();
+  if (on) { narrator.pause(); proof.pause(); }
   if (on && restart) demo.currentTime = 0;
   demo.play().catch(() => {});
   sound.setAttribute('aria-pressed', on);
@@ -26,6 +26,9 @@ $('#watch').addEventListener('click', () => {
 });
 // it doesn't keep talking when you scroll away
 if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => { if (!e.isIntersecting && !demo.muted) setSound(false); }, { threshold: 0.1 }).observe(demo);
+
+const proof = $('#proofVideo');
+proof.addEventListener('play', () => { if (!demo.muted) setSound(false); narrator.pause(); });
 
 /* ── The nine towns ─────────────────────────────────────────────────────── */
 const img = $('#stageImg'), rule = $('#stageRule'), cmd = $('#cmdRule'), stage = $('.stage');
@@ -49,7 +52,7 @@ const label = $('.play-t', play);
 const mark = () => { const n = narrator.duration ? (narrator.currentTime / narrator.duration) * LEVELS.length : 0; $$('i', bars).forEach((b, i) => b.classList.toggle('on', i < n)); };
 play.addEventListener('click', () => {
   if (!narrator.src) narrator.src = play.dataset.src;
-  if (narrator.paused) { setSound(false); narrator.play().catch(() => toast('The sound couldn’t be played.')); } else narrator.pause();
+  if (narrator.paused) { setSound(false); proof.pause(); narrator.play().catch(() => toast('The sound couldn’t be played.')); } else narrator.pause();
 });
 narrator.addEventListener('timeupdate', mark);
 for (const e of ['play', 'pause', 'ended']) narrator.addEventListener(e, () => {
