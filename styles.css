@@ -90,6 +90,17 @@ mark {
 .btn-block { width: 100%; }
 .btn-soon, .btn-soon:hover, .btn-soon:active { background: #8a8074; box-shadow: none; transform: none; cursor: default; }
 
+/* The choice between the two folders */
+.pick { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; background: var(--ink); }
+.pick a { display: flex; align-items: baseline; justify-content: center; gap: 10px; padding: 11px 14px; border-radius: 12px; text-decoration: none; color: #b8ad9f; font-size: 15px; line-height: 1.25; }
+.pick b { font: 800 16px/1.2 var(--head); letter-spacing: -0.01em; color: #fff; }
+.pick a:hover { background: rgba(255,255,255,.1); }
+.pick [aria-current], .pick [aria-current]:hover { background: var(--paper); color: var(--muted); }
+.pick [aria-current] b { color: var(--ink); }
+@media (max-width: 640px) {
+  .pick a { flex-direction: column; align-items: center; gap: 1px; padding: 9px 6px 10px; font-size: 13px; text-align: center; }
+}
+
 /* Nav */
 .nav { position: sticky; top: 0; z-index: 20; transition: background .2s, box-shadow .2s; }
 .nav.scrolled { background: rgba(243,237,226,.86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--line); }

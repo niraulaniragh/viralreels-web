@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>In This Town — Roblox-style story videos, made on your Mac</title>
+  <meta name="description" content="Type one strange rule. This folder writes the story, builds the block town, moves the characters and reads it out loud. You get a finished vertical video, ready to post. Not affiliated with Roblox.">
+  <meta name="theme-color" content="#8ecbff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="In This Town — Roblox-style story videos, made on your Mac">
+  <meta property="og:description" content="Type one strange rule. Get a finished story video with block characters, a narrator, captions, music and sound.">
+  <meta property="og:url" content="https://viralreels.fun/in-this-town/">
+  <meta property="og:image" content="https://viralreels.fun/in-this-town/media/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://viralreels.fun/in-this-town/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="town.css?v=4">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="pick" id="top" aria-label="Choose a folder">
+  <a href="../"><b>ViralReels</b><span>Reels that explain things</span></a>
+  <a href="./" aria-current="page"><b>Roblox-style videos</b><span>Stories in a block town</span></a>
+</nav>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top"><img src="favicon.svg" alt="" width="34" height="34"><span>In This Town</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#rules">Rules</a>
+      <a href="#how">How it works</a>
+      <a href="#voice">Narrator</a>
+      <a href="#inside">What’s inside</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" href="#get">Coming soon</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="chip">For Mac · Works with Claude Code</p>
+        <h1 class="cap">In this town, <b>you</b> make the <b>rules</b></h1>
+        <div class="says">
+          <p class="lead">Type one strange rule. This folder writes the story, builds the block town, moves the characters and reads it out loud. You get a finished vertical video.</p>
+          <div class="cta-row">
+            <button class="btn" type="button" id="watch">Watch with sound</button>
+            <a class="btn btn-white" href="#how">How it works</a>
+          </div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <video id="demo" src="media/one-undo.mp4?v=2" poster="media/one-undo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Demo video, One Undo: in this town, everybody gets one undo"></video>
+          <button class="sound" id="sound" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="off" d="m17 9 5 6m0-6-5 6"/><path class="on" d="M17 8.500a5 5 0 0 1 0 7M19.500 5.500a9 9 0 0 1 0 13"/></svg><span>Turn sound on</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="sec cream" id="rules">
+    <div class="wrap">
+      <div class="head">
+        <h2>Every video starts with one rule.</h2>
+        <p>Nine kinds of town come in the folder. Tap one.</p>
+      </div>
+      <div class="rules">
+        <figure class="stage" aria-live="polite">
+          <img id="stageImg" src="media/town-suburb.jpg" alt="A block character in a sunny suburb" width="720" height="900">
+          <figcaption class="cap"><span>In this town,</span> <b id="stageRule">everybody gets one undo</b></figcaption>
+        </figure>
+        <div class="towns-side">
+          <div class="towns" role="group" aria-label="Kinds of town">
+            <button type="button" class="on" aria-pressed="true" data-town="suburb" data-rule="everybody gets one undo"><img src="media/town-suburb.jpg" alt="" loading="lazy"><span>Suburb</span></button>
+            <button type="button" aria-pressed="false" data-town="snow" data-rule="a snowman melts when you forget it"><img src="media/town-snow.jpg" alt="" loading="lazy"><span>Snow</span></button>
+            <button type="button" aria-pressed="false" data-town="beach" data-rule="the sea returns one lost thing a day"><img src="media/town-beach.jpg" alt="" loading="lazy"><span>Beach</span></button>
+            <button type="button" aria-pressed="false" data-town="blossom" data-rule="a petal falls every time you lie"><img src="media/town-blossom.jpg" alt="" loading="lazy"><span>Blossom</span></button>
+            <button type="button" aria-pressed="false" data-town="autumn" data-rule="autumn lasts until you say sorry"><img src="media/town-autumn.jpg" alt="" loading="lazy"><span>Autumn</span></button>
+            <button type="button" aria-pressed="false" data-town="desert" data-rule="nobody is allowed to say no"><img src="media/town-desert.jpg" alt="" loading="lazy"><span>Desert</span></button>
+            <button type="button" aria-pressed="false" data-town="neon" data-rule="the signs can’t lie"><img src="media/town-neon.jpg" alt="" loading="lazy"><span>Neon city</span></button>
+            <button type="button" aria-pressed="false" data-town="spooky" data-rule="the last light must never go out"><img src="media/town-spooky.jpg" alt="" loading="lazy"><span>Spooky</span></button>
+            <button type="button" aria-pressed="false" data-town="village" data-rule="everybody swaps jobs at noon"><img src="media/town-village.jpg" alt="" loading="lazy"><span>Village</span></button>
+          </div>
+          <p class="cmd"><span aria-hidden="true">$</span> ./make-story "<span id="cmdRule">everybody gets one undo</span>"</p>
+          <p class="note">Those are only examples: your rule can be anything. No ideas today? Type <code>./make-story</code> alone and it thinks of one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="sec sky" id="how">
+    <div class="wrap">
+      <div class="head">
+        <h2>You bring the rule. It builds the town.</h2>
+      </div>
+      <ol class="how">
+        <li><img src="media/f-install.jpg" alt="A block character opening a box" loading="lazy" width="900" height="640"><h3>Install it once</h3><p>Open Terminal in the folder and type <code>./install</code>. It takes about 10 minutes, or 20–30 with the narrator.</p></li>
+        <li><img src="media/f-story.jpg" alt="A teacher pointing at a blackboard that says Rule number 1" loading="lazy" width="900" height="640"><h3>Type a rule</h3><p>Claude writes a story of about a minute, plans around 50 shots and looks at every one of them before making the video.</p></li>
+        <li><img src="media/f-post.jpg" alt="A block character laughing at his phone" loading="lazy" width="900" height="640"><h3>Watch it, change it, post it</h3><p>“Make the ending sadder.” “Put it in the snow.” You get the video, the cover and the text for the post. You decide when to post it.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- VOICE -->
+  <section class="sec night" id="voice">
+    <div class="wrap voice">
+      <div>
+        <h2>A narrator who stays calm about everything.</h2>
+        <p>Flat, quick and a little too high, like the voices these videos are known for. It comes with the folder and runs on your own Mac, so you can use it as much as you like.</p>
+        <p>It’s an original voice, invented for this folder. It doesn’t belong to any person or creator.</p>
+        <p class="note">Not your taste? <code>./voice --pitch -2</code> makes it deeper, <code>./voice --speedup 1.2</code> calmer. You can also describe a new narrator, or record your own voice.</p>
+      </div>
+      <button class="play" type="button" id="playVoice" aria-pressed="false" data-src="media/narrator.m4a?v=1">
+        <span class="play-ico" aria-hidden="true"></span>
+        <span class="bars" id="bars" aria-hidden="true"></span>
+        <span class="play-t">Hear the narrator</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- INSIDE -->
+  <section class="sec grass" id="inside">
+    <div class="wrap">
+      <div class="head">
+        <h2>A whole town in one folder.</h2>
+        <p>Everything here was made for this folder: our own block people, sets, objects, music and sounds.</p>
+      </div>
+      <img class="cast" src="media/cast.jpg" alt="Ten block characters in a row: a rocker, a grandmother, a chef, a kid, a boy in a blue hoodie, a teacher, a wizard, a police officer, a mayor and a boy with an afro" loading="lazy" width="1920" height="900">
+      <ul class="facts">
+        <li><img src="media/f-town.jpg" alt="The whole town seen from above" loading="lazy" width="760" height="540"><b>26 places</b><span>From a classroom to a secret lab, or the whole town from above.</span></li>
+        <li><img src="media/f-camera.jpg" alt="A boy running away from an angry crowd at sunset" loading="lazy" width="760" height="540"><b>88 movements</b><span>Run, hug, faint, floss, sneeze… alone or in a crowd of 40.</span></li>
+        <li><img src="media/f-faces.jpg" alt="Three characters: one laughing, one shocked and one crying" loading="lazy" width="760" height="540"><b>29 faces</b><span>They blink, look around and change on the exact word.</span></li>
+        <li><img src="media/f-objects.jpg" alt="A clock, a chest, a robot, a rocket, a trophy, a dog, a burger and a red button" loading="lazy" width="760" height="540"><b>140+ objects</b><span>If your story needs one that isn’t there, Claude builds it.</span></li>
+        <li><img src="media/f-light.jpg" alt="A boy walking with a red umbrella in a storm" loading="lazy" width="760" height="540"><b>11 kinds of light</b><span>Day, sunset, night, storm… with rain, snow, leaves or petals.</span></li>
+        <li><img src="media/f-stage.jpg" alt="A singer on a stage with speakers and a drum" loading="lazy" width="760" height="540"><b>51 sounds</b><span>And 6 pieces of music that change with the mood of the story.</span></li>
+      </ul>
+      <p class="under">Mix 15 hairstyles, 16 hats and 12 outfits to make your own cast. They look the same in every part of the story.</p>
+    </div>
+  </section>
+
+  <!-- CHECK -->
+  <section class="sec cream" id="check">
+    <div class="wrap split">
+      <div>
+        <h2>It looks at every shot before you do.</h2>
+        <p>Before making the video, it draws each shot once and checks that you can tell what’s going on without the sound. If a shot doesn’t work, it changes it.</p>
+        <p>For each rule you get:</p>
+        <ul class="ticks">
+          <li>The video, 1080 × 1920, 50 to 80 seconds long</li>
+          <li>A cover for your profile</li>
+          <li>The text and hashtags for the post</li>
+          <li>All the shots in one image</li>
+          <li>The script, so you can change any line</li>
+        </ul>
+        <p>People asking for part 2? <code>./make-story --part-2 one-undo</code> goes back to the same town with the same people.</p>
+      </div>
+      <figure class="sheet">
+        <img src="media/sheet.jpg" alt="The shots of the demo video One Undo, in order, in one image" loading="lazy">
+        <figcaption>The first 24 shots of “One Undo”, the video at the top of this page.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHICH -->
+  <section class="sec white" id="which">
+    <div class="wrap">
+      <div class="head">
+        <h2>Two folders.<br>Two different things.</h2>
+        <p>They don’t share anything, and neither one includes the other.</p>
+      </div>
+      <div class="table" role="table" aria-label="ViralReels and In This Town compared">
+        <div role="row" class="t-head"><span role="columnheader"></span><b role="columnheader">In This Town</b><b role="columnheader">ViralReels</b></div>
+        <div role="row"><b role="rowheader">It makes</b><span role="cell">Made-up stories about one strange rule</span><span role="cell">Reels that explain something true</span></div>
+        <div role="row"><b role="rowheader">It looks like</b><span role="cell">Block people in a 3D toy town</span><span role="cell">Drawn scenes in 13 styles</span></div>
+        <div role="row"><b role="rowheader">You type</b><span role="cell"><code>./make-story "nobody can say no"</code></span><span role="cell"><code>./make-reel "why ice floats"</code></span></div>
+        <div role="row"><b role="rowheader">Posting</b><span role="cell">You post the video yourself</span><span role="cell">You approve it on your phone and it’s scheduled</span></div>
+        <div role="row"><b role="rowheader"></b><span role="cell">You’re here</span><span role="cell"><a href="../">See ViralReels</a></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET IT -->
+  <section class="sec sky" id="get">
+    <div class="wrap get">
+      <div class="slab">
+        <h2>In This Town</h2>
+        <p>The complete folder: the story method, the 3D town, the characters, the narrator, the music and the sounds.</p>
+        <span class="btn btn-block btn-soon">Coming soon</span>
+        <ul class="ticks">
+          <li>Make as many videos as you like</li>
+          <li>Post them and earn money with them: they’re yours</li>
+          <li>Step-by-step guide in English</li>
+        </ul>
+      </div>
+      <div class="slab slab-plain">
+        <h3>What you need</h3>
+        <ul class="need">
+          <li><b>A Mac</b> with internet and about 3 GB of free space.</li>
+          <li><b>Claude Code</b> with a paid Claude plan (Pro or higher). You get it separately from Anthropic.</li>
+          <li><b>For the narrator:</b> an Apple chip (M1 or later) and about 9 GB more. On Intel Macs it uses one of Microsoft’s free online voices instead.</li>
+        </ul>
+        <p class="note">License for one person, or a business of up to 3 people.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec cream" id="faq">
+    <div class="wrap narrow">
+      <div class="head"><h2>Questions</h2></div>
+      <div class="faq">
+        <details><summary>Is this made by Roblox?</summary><p>No. It isn’t made by, connected to, sponsored by or approved by Roblox Corporation, and it contains none of their characters, logos or files. “Roblox-style” only describes the look: block people in a toy town. Please don’t present your videos as official Roblox content.</p></details>
+        <details><summary>Is it part of ViralReels?</summary><p>No. They’re two separate folders that make two different kinds of video. <a href="../">ViralReels</a> makes reels that explain something. In This Town makes stories with block characters.</p></details>
+        <details><summary>What exactly do I get?</summary><p>A folder you install on your Mac. Inside are the method for writing the stories, the 3D town, the characters, the narrator, the music and the sounds. Claude Code (Anthropic’s assistant) uses it to write and direct each video.</p></details>
+        <details><summary>Are the stories original?</summary><p>Yes. Each one is written from your rule, and the folder is told never to retell somebody else’s video. Anyone can use the format. The stories, characters and voices of other creators belong to them.</p></details>
+        <details><summary>Whose voice is the narrator?</summary><p>Nobody’s. It was invented from a written description for this folder. You can make it deeper, higher, slower or faster, describe a new one, or use a recording of your own voice.</p></details>
+        <details><summary>Can I choose the characters?</summary><p>Yes, in your own words: “the mom has red hair and a green dress”. There are 15 hairstyles, 16 hats and 12 outfits, in any colour.</p></details>
+        <details><summary>How long does a video take?</summary><p>It works by itself while you do something else, and the first story takes the longest because the narrator reads every line. After that, changes are quicker: it keeps the lines it has already read. Leave the Mac plugged in with the lid open.</p></details>
+        <details><summary>Does it post for me?</summary><p>No. It never posts anything. You get the video, the cover and the text, and you post them where you like.</p></details>
+        <details><summary>Do I need to know how to code?</summary><p>No. You type <code>./install</code> once and follow the guide. After that you ask for stories in your own words.</p></details>
+        <details><summary>Does it work on Windows?</summary><p>No. For now it’s only for Mac.</p></details>
+        <details><summary>Are there monthly fees?</summary><p>Not for this folder. The only monthly cost is your Claude plan, which you pay to Anthropic. The narrator, the music and the sounds are included.</p></details>
+        <details><summary>Can it make stories in other languages?</summary><p>Yes, by changing one setting. The included narrator speaks English, so for another language you describe a new narrator or record your own.</p></details>
+        <details><summary>Are the videos suitable for children?</summary><p>The method keeps the stories free of gore, sex and real tragedies. You’re the one who posts them, so watch each video first and follow the platform’s rules about children and about AI-made content.</p></details>
+        <details><summary>Will my videos go viral?</summary><p>Nobody can promise that. You get a well-told story and a clean video. The views depend on your rule, your consistency and each platform.</p></details>
+        <details><summary>Are there refunds?</summary><p>Not for a change of mind: it’s an instant download and, when you buy, you agree that you lose the 14-day right of withdrawal. If the folder is faulty or isn’t what we describe, we fix it for free. If it can’t be fixed, you get what the law gives you, including your money back.</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="favicon.svg" alt="" width="34" height="34"><span>In This Town</span></a>
+    <p>Not made by, connected to, sponsored by or approved by Roblox Corporation. “Roblox” is a trademark of Roblox Corporation, used here only to describe a style of video. All the characters, sets and objects are our own designs.</p>
+    <p>Claude and Claude Code are trademarks of Anthropic, and In This Town is not affiliated with Anthropic. This website doesn’t use cookies.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="town.js?v=3"></script>
+</body>
+</html>

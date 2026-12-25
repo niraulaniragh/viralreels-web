@@ -17,14 +17,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
+<nav class="pick" id="top" aria-label="Choose a folder">
+  <a href="./" aria-current="page"><b>ViralReels</b><span>Reels that explain things</span></a>
+  <a href="in-this-town/"><b>Roblox-style videos</b><span>Stories in a block town</span></a>
+</nav>
+
+<header class="nav">
   <div class="wrap nav-in">
     <a class="logo" href="#top" aria-label="ViralReels, home">
       <span class="bit" data-bit="idle" aria-hidden="true"></span>
@@ -296,6 +301,7 @@
       </div>
       <div class="faq reveal">
         <details><summary>What exactly is ViralReels?</summary><p>A folder you install on your Mac. Inside are the method, the video engine, the voice, the music, the sounds and the 3D models. Claude Code (Anthropic’s assistant) uses it to make each reel from start to finish: it researches, writes, adds the voice, draws, edits and reviews.</p></details>
+        <details><summary>Does it make Roblox-style videos?</summary><p>No. That’s a different folder, <a href="in-this-town/">In This Town</a>: made-up stories with block characters. The two are separate, and neither one includes the other.</p></details>
         <details><summary>What do I need?</summary><p>A Mac (Apple Silicon or Intel) with internet and about 3 GB of free space, and Claude Code with a paid Claude plan (Pro or higher), which you get separately from Anthropic. For the natural voice: a Mac with an Apple chip (M1 or later), about 9 GB more free space and, ideally, 16 GB of RAM.</p></details>
         <details><summary>Does it work on Windows?</summary><p>No. For now, ViralReels is only for Mac.</p></details>
         <details><summary>Do I need to know how to code?</summary><p>No. You open Terminal, type <code>./install</code> and follow the step-by-step guide. After that, you ask Claude for reels in your own words: “make me a reel about…”.</p></details>
