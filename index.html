@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -27,6 +27,7 @@
 <nav class="pick" id="top" aria-label="Choose a folder">
   <a href="./" aria-current="page"><b>ViralReels</b><span>Reels that explain things</span></a>
   <a href="in-this-town/"><b>Roblox-style videos</b><span>Stories in a block town</span></a>
+  <a href="#mix"><b>The Mix</b><span>Both folders, €89</span></a>
 </nav>
 
 <header class="nav">
@@ -292,6 +293,33 @@
     </div>
   </section>
 
+  <!-- THE MIX -->
+  <section class="sec mix-sec" id="mix">
+    <div class="wrap">
+      <div class="mix reveal">
+        <div>
+          <p class="kicker">The Mix</p>
+          <h2>Want both folders? Take <mark>The Mix</mark>.</h2>
+          <p class="mix-p">ViralReels and In This Town, complete, in one purchase. It’s €59 less than buying them one by one.</p>
+          <p class="amount"><span>€89</span><small>one payment for the two</small></p>
+          <span class="btn btn-soon">Coming soon</span>
+          <ul class="checks">
+            <li><b>ViralReels:</b> reels that explain something true, approved on your phone and scheduled</li>
+            <li><b>In This Town:</b> Roblox-style stories with block characters in a 3D town</li>
+            <li>Two separate folders: use one, the other, or both</li>
+            <li>The same Mac and the same Claude plan work for both</li>
+          </ul>
+          <p class="muted small">Only want one? ViralReels is <a href="#price">€79</a> and In This Town is <a href="in-this-town/#get">€69</a>. In This Town isn’t made by or connected to Roblox.</p>
+        </div>
+        <div class="mix-pics">
+          <img src="media/mix-reel.jpg?v=1" alt="A ViralReels video: why ice floats" loading="lazy" width="400" height="712">
+          <span aria-hidden="true">+</span>
+          <img src="media/mix-town.jpg?v=1" alt="An In This Town video: a girl and the mayor in a living room" loading="lazy" width="400" height="712">
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section class="sec" id="faq">
     <div class="wrap narrow">
@@ -301,7 +329,7 @@
       </div>
       <div class="faq reveal">
         <details><summary>What exactly is ViralReels?</summary><p>A folder you install on your Mac. Inside are the method, the video engine, the voice, the music, the sounds and the 3D models. Claude Code (Anthropic’s assistant) uses it to make each reel from start to finish: it researches, writes, adds the voice, draws, edits and reviews.</p></details>
-        <details><summary>Does it make Roblox-style videos?</summary><p>No. That’s a different folder, <a href="in-this-town/">In This Town</a>: made-up stories with block characters. The two are separate, and neither one includes the other.</p></details>
+        <details><summary>Does it make Roblox-style videos?</summary><p>No. That’s a different folder, <a href="in-this-town/">In This Town</a>: made-up stories with block characters. The two are separate, and neither one includes the other. If you want both, <a href="#mix">The Mix</a> has the two complete folders for €89.</p></details>
         <details><summary>What do I need?</summary><p>A Mac (Apple Silicon or Intel) with internet and about 3 GB of free space, and Claude Code with a paid Claude plan (Pro or higher), which you get separately from Anthropic. For the natural voice: a Mac with an Apple chip (M1 or later), about 9 GB more free space and, ideally, 16 GB of RAM.</p></details>
         <details><summary>Does it work on Windows?</summary><p>No. For now, ViralReels is only for Mac.</p></details>
         <details><summary>Do I need to know how to code?</summary><p>No. You open Terminal, type <code>./install</code> and follow the step-by-step guide. After that, you ask Claude for reels in your own words: “make me a reel about…”.</p></details>
@@ -353,6 +381,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

@@ -2,6 +2,7 @@
 
 const CONFIG = {
   buyUrl: '',
+  mixUrl: '', // The Mix: both folders in one purchase (the same link goes in in-this-town/town.js)
 };
 
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -163,9 +164,10 @@ function toast(msg) {
   clearTimeout(toastT);
   toastT = setTimeout(() => toastEl.classList.remove('show'), 3600);
 }
-$$('[data-buy]').forEach((a) => {
-  if (CONFIG.buyUrl) {
-    a.href = CONFIG.buyUrl;
+$$('[data-buy], [data-mix]').forEach((a) => {
+  const url = a.hasAttribute('data-mix') ? CONFIG.mixUrl : CONFIG.buyUrl;
+  if (url) {
+    a.href = url;
     a.rel = 'noopener';
   } else {
     a.addEventListener('click', (e) => { e.preventDefault(); toast('Preview: the payment link isn’t connected yet.'); });

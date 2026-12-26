@@ -2,6 +2,7 @@
 
 const CONFIG = {
   buyUrl: '',
+  mixUrl: '', // The Mix: both folders in one purchase (the same link goes in ../app.js)
 };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -86,8 +87,9 @@ function toast(text) {
   clearTimeout(timer);
   timer = setTimeout(() => t.classList.remove('show'), 3600);
 }
-$$('[data-buy]').forEach((a) => {
-  if (CONFIG.buyUrl) { a.href = CONFIG.buyUrl; a.rel = 'noopener'; }
+$$('[data-buy], [data-mix]').forEach((a) => {
+  const url = a.hasAttribute('data-mix') ? CONFIG.mixUrl : CONFIG.buyUrl;
+  if (url) { a.href = url; a.rel = 'noopener'; }
   else a.addEventListener('click', (e) => { e.preventDefault(); toast('Preview: the payment link isn’t connected yet.'); });
 });
 const nav = $('.nav');
