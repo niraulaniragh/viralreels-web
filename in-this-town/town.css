@@ -1,5 +1,6 @@
 /* In This Town — sales page. Separate from ViralReels: nothing here is shared with ../styles.css. */
 :root {
+  --hero: #7cb8d0; /* the sky of media/hero.jpg */
   --sky: #8ecbff; --sky-l: #d7edff; --grass: #69c45c; --sun: #ffd93b; --sun-d: #d8a400; --red: #ff5151;
   --ink: #161a2b; --ink2: #41485f; --cream: #fff7e0; --white: #fff; --night: #1d2142;
   --head: 'Fredoka', ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif;
@@ -56,7 +57,7 @@ code { font: 600 .84em var(--mono); background: rgba(22,26,43,.09); color: var(-
 .nav-links a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
 
 /* The top of the page is a street of the town */
-.hero { margin-top: -72px; padding: 104px 0 0; background: var(--sky) url(media/hero.jpg?v=2) 50% 100% / cover no-repeat; }
+.hero { margin-top: -72px; padding: 104px 0 0; background: var(--hero) url(media/hero.jpg?v=3) 50% 100% / cover no-repeat; }
 .hero-in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 40px; min-height: 890px; }
 .hero-copy { padding-top: 18px; }
 .chip { display: inline-block; font-weight: 800; font-size: 15px; color: var(--ink); background: #fff; border-radius: 10px; padding: 7px 13px; }
@@ -136,6 +137,10 @@ h1.cap { font-size: clamp(47px, 6.3vw, 86px); line-height: 1.02; margin: 18px 0 
 
 /* Inside */
 .cast { width: 100%; border-radius: 30px; box-shadow: 0 26px 44px -24px rgba(16,56,10,.75); }
+.wall { margin: 20px 0 0; background: #fff; border-radius: 30px; overflow: hidden; box-shadow: inset 0 -9px 0 #d5ecd0; }
+.wall img { display: block; width: 100%; height: auto; }
+.wall figcaption { padding: 20px 26px 30px; font-size: 18px; color: var(--ink2); max-width: 74ch; }
+.wall b { font: 700 22px/1.2 var(--head); color: var(--ink); }
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
 .facts li { background: #fff; border-radius: 26px; overflow: hidden; padding-bottom: 28px; box-shadow: inset 0 -9px 0 #d5ecd0; line-height: 1.45; color: var(--ink2); }
 .facts b { display: block; font: 700 28px/1.1 var(--head); color: var(--ink); margin: 18px 22px 6px; }
@@ -186,7 +191,7 @@ h1.cap { font-size: clamp(47px, 6.3vw, 86px); line-height: 1.02; margin: 18px 0 
 
 @media (max-width: 980px) {
   .nav-links { display: none; } .nav .btn { margin-left: auto; }
-  .hero { padding-top: 84px; background: linear-gradient(var(--sky) calc(100% - 621px), rgba(142,203,255,0) calc(100% - 380px)), var(--sky) url(media/hero.jpg?v=2) 50% 100% / auto 620px no-repeat; }
+  .hero { padding-top: 84px; background: linear-gradient(var(--hero) calc(100% - 621px), rgba(124,184,208,0) calc(100% - 380px)), var(--hero) url(media/hero.jpg?v=3) 50% 100% / auto 620px no-repeat; }
   .hero-in { grid-template-columns: 1fr; gap: 30px; }
   .phone { margin: 0 0 60px; } .says { max-width: 640px; } .says::after { display: none; }
   .rules, .proof, .voice, .split, .get { grid-template-columns: minmax(0, 1fr); gap: 34px; }
@@ -201,7 +206,7 @@ h1.cap { font-size: clamp(47px, 6.3vw, 86px); line-height: 1.02; margin: 18px 0 
   .cta-row .btn { flex: 1 1 100%; }
   .towns { gap: 8px; } .towns span { font-size: 14px; padding: 8px 9px 9px; }
   .facts { gap: 12px; } .facts b { font-size: 21px; margin: 13px 14px 4px; } .facts span { font-size: 15px; margin: 0 14px; } .facts li { border-radius: 20px; }
-  .cast { aspect-ratio: 4 / 3; object-fit: cover; }
+  .cast { aspect-ratio: 4 / 3; object-fit: cover; } .wall img { aspect-ratio: 1; object-fit: cover; object-position: 38% 50%; } .wall figcaption { padding: 16px 18px 26px; font-size: 16px; }
   .slab { padding: 28px 22px 38px; border-radius: 26px; }
   .table > div { grid-template-columns: 1fr 1fr; gap: 4px 18px; }
   .table [role=rowheader] { grid-column: 1 / -1; font-size: 15px; } .table .t-head span { display: none; } .table .t-head { font-size: 20px; }
